@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3895-count-digit-appearances) |
 | [3925-concatenate-array-with-reverse](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3925-concatenate-array-with-reverse) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Hash Table
 |  |
 | ------- |
@@ -608,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3894-traffic-signal-color](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3895-count-digit-appearances) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/4000-largest-integer-with-given-digit-sum) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Brainteaser
 |  |
 | ------- |
@@ -843,6 +845,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Quickselect
 |  |
 | ------- |
@@ -881,6 +884,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2443-sum-of-number-and-its-reverse](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3483-unique-3-digit-even-numbers) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Merge Sort
 |  |
 | ------- |
