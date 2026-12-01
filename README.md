@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0217-contains-duplicate) |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [2679-sum-in-a-matrix](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/2679-sum-in-a-matrix) |
@@ -735,6 +737,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -958,6 +961,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -1066,6 +1070,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
 ## Algorithm X
 |  |
 | ------- |
