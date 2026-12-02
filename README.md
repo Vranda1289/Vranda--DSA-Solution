@@ -413,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3866-first-unique-even-element](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3866-first-unique-even-element) |
+| [4006-count-valid-prefixes](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/4006-count-valid-prefixes) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -515,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3894-traffic-signal-color](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/3941-password-strength) |
+| [4006-count-valid-prefixes](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/4006-count-valid-prefixes) |
 ## Simulation
 |  |
 | ------- |
