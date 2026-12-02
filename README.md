@@ -928,6 +928,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0700-search-in-a-binary-search-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1609-even-odd-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1609-even-odd-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -952,6 +953,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0700-search-in-a-binary-search-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1609-even-odd-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1609-even-odd-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -967,6 +969,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1609-even-odd-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1609-even-odd-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
