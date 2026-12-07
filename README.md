@@ -747,6 +747,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0386-lexicographical-numbers](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0386-lexicographical-numbers) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0547-number-of-provinces) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Trie
@@ -970,6 +971,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0547-number-of-provinces) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1609-even-odd-tree) |
 ## Binary Search Tree
@@ -1078,6 +1080,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0547-number-of-provinces) |
 ## Algorithm X
 |  |
 | ------- |
@@ -1086,4 +1089,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
