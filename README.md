@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0037-sudoku-solver](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0042-trapping-rain-water) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0128-longest-consecutive-sequence) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0240-search-a-2d-matrix-ii) |
@@ -815,6 +818,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0051-n-queens) |
@@ -1091,6 +1095,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0051-n-queens) |
 ## Data Stream
 |  |
@@ -1100,4 +1105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0547-number-of-provinces) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Vranda1289/Vranda--DSA-Problem/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
